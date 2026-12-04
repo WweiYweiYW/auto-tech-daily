@@ -6045,6 +6045,25 @@
         "email": "2026-12-04T05:30:11.743003+00:00",
         "feishu": "2026-12-04T05:30:11.743003+00:00"
       }
+    },
+    "63dac2b17a40990fee18fef52f97d5b28c0708264e56b9c353280e67284ff5fe": {
+      "id": "63dac2b17a40990fee18fef52f97d5b28c0708264e56b9c353280e67284ff5fe",
+      "keys": [
+        "63dac2b17a40990fee18fef52f97d5b28c0708264e56b9c353280e67284ff5fe",
+        "93f58ade8e30458ce681a7d36257e022d5e0123a385b0dcc70cfcffa6f187265"
+      ],
+      "title": "微软清理 Win11 底层，宣布弃用火线驱动栈等 5 项陈旧技术",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 Windows Latest 昨日（12 月 3 日）发布博文，报道称微软清理 Windows 11 底层陈旧技术，已于 12 月 1 日弃用火线（IEEE 1394）驱动栈等 5 项技术，但官方尚未公布移除时间。 IT之家翻译官方公告内容如下： 功能 详细说明与应对措施 弃用公告日期 IEEE 1394（FireWire）驱动程序堆栈 Windows 的 IEEE 1394 驱动程序堆栈已被弃用，且不再积极开发。对于新的硬件设计，请选用能够满足设备需求的受支持替代接口。此公告不会移除该驱动程序，也不会停用现有的 IEEE 1394 设备。 2026 年 12 月 1 日 USB Type-C 端口控制器接口类扩展（UcmTcpciCx） USB Type-C 端口控制器接口类扩展 UcmTcpciCx.sys 已被弃用，且不再积极开发。对于新的系统设计，请使用 USB Type-C 连接器系统软件接口（UCSI）。基于 ACPI 的 UCSI 设计可使用 Windows 提供的 UcmUcsiCx.sys 与 UcmUcsiAcpiClient.sys 驱动程序。迁移到 UCSI 需要兼容的硬件与固件实现，并非仅更换驱动程序即可完成。此弃用并不适用于 USB Type-C 或 USB Power Delivery 整体技术。 2026 年 12 月 1 日 ChipIdea USB 功能控制器驱动程序（UfxChipidea） Windows 提供的 ChipIdea USB 功能控制器驱动程序 UfxChipidea.sys 已被弃用，且不再积极开发。请勿在新的硬件设计中使用该驱动程序。此弃用仅适用于 ChipIdea 控制器驱动程序。 2026 年 12 月 1 日 旧版 USB 主机控制器驱动程序（EHCI、OHCI 与 UHCI） 此公告不会移除 USB 支持，也不会弃用 USB 端口或 USB 外围设备，包括 USB 1.x 和 USB 2.0 设备。仅 Windows 针对以下主机控制器的驱动程序已被弃用，且不再积极开发。此公告不会移除这些驱动程序，也不会移除 Windows 对现有 EHCI、OHCI 或 UHCI 控制器的支持。在使用 xHCI 控制器的现代 PC 上，USB 1.x 和 USB 2.0 设备会通过 xHCI 连接，并使用 Windows xHCI 驱动程序堆栈，而不是这些旧版控制器及其驱动程序。新的系统设计应采用兼容 xHCI 的控制器，并使用 Windows xHCI 驱动程序堆栈。 2026 年 12 月 1 日 串行框架扩展版本 1（SerCx） 串行框架扩展版本 1（SerCx）已被弃用，且不再积极开发。新的串行控制器驱动程序应使用串行框架扩展版本 2（SerCx2）。 2026 年 12 月 1 日 微软表示弃用这些老旧驱动组件后，从而倒逼硬件厂商转向更现代、受支持的接口方案，现阶段不会影响用户使用，USB-C、USB 2.0 闪存盘、USB 1.x 设备及现有火线设备仍可继续使用。 其中，火线曾是 DV 摄像机和专业音频设备的常用接口，微软最后一次大规模更新该驱动栈还要追溯到 Windows 7。旧版 EHCI、OHCI 和 UHCI 则分别对应 USB 2.0 与 USB 1.x 主机控制器，现代 PC 已普遍采用可兼容新旧设备的 xHCI 控制器。 除驱动清理外，微软还在推进 Windows 11 界面现代化，逐步以 WinUI 3 取代陈旧的 Win32 对话框。文件资源管理器属性、运行窗口和自动播放等界面已开始更新，设备管理器等旧控制台也在改造范围内。",
+      "link": "https://www.ithome.com/1/036/906.htm",
+      "source": "IT之家",
+      "published": "2026-12-04T06:12:57+00:00",
+      "category": "底盘技术",
+      "seen_at": "2026-12-04T06:23:51.581411+00:00",
+      "delivery": {
+        "email": "pending",
+        "feishu": "pending"
+      },
+      "status": "pending"
     }
   },
   "last_sent_dates": {
