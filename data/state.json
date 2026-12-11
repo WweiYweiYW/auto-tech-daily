@@ -4606,11 +4606,12 @@
       "seen_at": "2026-11-28T13:10:56.874745+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-28T13:10:56.874745+00:00"
+        "email": "2026-11-28T13:10:56.874745+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "b36531473f73c50aa85d541c464a49fc49ccc0eac367cb25cf3e8bd8d38163f1": {
@@ -4674,11 +4675,12 @@
       "seen_at": "2026-11-28T13:10:56.874745+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-28T13:10:56.874745+00:00"
+        "email": "2026-11-28T13:10:56.874745+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "2238e5f6302abc124794514e3594c0531dee86eb4959a85c25458384d48edf18": {
@@ -4696,11 +4698,12 @@
       "seen_at": "2026-11-28T13:10:56.874745+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-28T13:10:56.874745+00:00"
+        "email": "2026-11-28T13:10:56.874745+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "504ed924236910e7083ccc83dc5448fa4dc0d37361fc1894ec175c17c7faf1bd": {
@@ -4718,11 +4721,12 @@
       "seen_at": "2026-11-28T13:10:56.874745+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-28T13:10:56.874745+00:00"
+        "email": "2026-11-28T13:10:56.874745+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "cf22d49a2fc2640ea53b261c03fcea6d9d9911600e88c6465a6c5d7a1f5f2853": {
@@ -4832,11 +4836,12 @@
       "seen_at": "2026-11-29T13:29:27.237033+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-29T13:29:27.237033+00:00"
+        "email": "2026-11-29T13:29:27.237033+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "46cdca11774d522d2e523e638ee3486822aa2f8273e4d82d5450886afe4e8c83": {
@@ -4922,11 +4927,12 @@
       "seen_at": "2026-11-29T13:29:27.237033+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-29T13:29:27.237033+00:00"
+        "email": "2026-11-29T13:29:27.237033+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "dce15f0846804ea261811e7400fde2ab43a91fa3a3e645117884741c1ea3ed44": {
@@ -4966,11 +4972,12 @@
       "seen_at": "2026-11-29T13:29:27.237033+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-29T13:29:27.237033+00:00"
+        "email": "2026-11-29T13:29:27.237033+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "18b7690f8d4f0fb3a602297f3482d460ad85791aafdac5cebf275392a9cc75ca": {
@@ -5057,11 +5064,12 @@
       "seen_at": "2026-11-29T13:29:27.237033+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-11-29T13:29:27.237033+00:00"
+        "email": "2026-11-29T13:29:27.237033+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
       }
     },
     "4212e9cb51d053fc25790d601d0af3a30f8aeb9e6a458a211ca162ac312a52c4": {
@@ -7958,10 +7966,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-10T20:04:16.367818+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-11T05:57:24.179829+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
+      }
     },
     "52bf447f8dbb4da60c07c36022694a0b30ea75599b64276bb6dfd86e7146570f": {
       "id": "52bf447f8dbb4da60c07c36022694a0b30ea75599b64276bb6dfd86e7146570f",
@@ -7977,10 +7989,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-10T20:04:16.367818+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-11T05:57:24.179829+00:00"
+      }
     },
     "d9ca601526837e82b088c130f530c16cfc6f635e35113e4360bd08ec258c9781": {
       "id": "d9ca601526837e82b088c130f530c16cfc6f635e35113e4360bd08ec258c9781",
@@ -7996,10 +8011,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-10T20:04:16.367818+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-11T05:57:24.179829+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
+      }
     },
     "631ea356306259a9c08ab8d0e1ff0638d290c5bb43c2fdd0345fc6bec6525656": {
       "id": "631ea356306259a9c08ab8d0e1ff0638d290c5bb43c2fdd0345fc6bec6525656",
@@ -8015,10 +8034,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-10T20:04:16.367818+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-11T05:57:24.179829+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
+      }
     },
     "3607c3260fcd8cf469f02fb338a74276879b8f7ac71056c15b1e0011a7a567c3": {
       "id": "3607c3260fcd8cf469f02fb338a74276879b8f7ac71056c15b1e0011a7a567c3",
@@ -8034,14 +8057,18 @@
       "category": "底盘技术",
       "seen_at": "2026-12-10T20:04:16.367818+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-11T05:57:24.179829+00:00",
+        "feishu": "2026-12-11T05:57:24.179829+00:00"
+      }
     }
   },
   "last_sent_dates": {
-    "email": "2026-12-10",
-    "feishu": "2026-12-10"
+    "email": "2026-12-11",
+    "feishu": "2026-12-11"
   }
 }
