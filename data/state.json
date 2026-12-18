@@ -7021,11 +7021,12 @@
       "seen_at": "2026-12-07T15:36:17.248118+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-12-07T15:36:17.248118+00:00"
+        "email": "2026-12-07T15:36:17.248118+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
       }
     },
     "0a9f7755becafed46c26ae91f6fb4f9c2d7b41e264a3efcb0ee74aac0a7c26d0": {
@@ -9626,10 +9627,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-17T11:12:32.076961+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "66c0cb5b038ec5b3fdea908589b7e871ff9e940f5574c9854936e3e3dbace265": {
       "id": "66c0cb5b038ec5b3fdea908589b7e871ff9e940f5574c9854936e3e3dbace265",
@@ -9645,10 +9649,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T11:12:32.076961+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "ae70d7ee24c97ce8d29e5cb291e074d65412c7e42c19a7fa03d5bccc40504bce": {
       "id": "ae70d7ee24c97ce8d29e5cb291e074d65412c7e42c19a7fa03d5bccc40504bce",
@@ -9664,10 +9672,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-17T11:12:32.076961+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "ba829e6da5eb48f22d233fbe0c86e21a5bbdb0405ad99035119c9f49fc0f087a": {
       "id": "ba829e6da5eb48f22d233fbe0c86e21a5bbdb0405ad99035119c9f49fc0f087a",
@@ -9683,10 +9694,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T11:12:32.076961+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "acef7f666850ecd9d0c6b13e68d5287d119c2ebf163dae44eb4c31105767e651": {
       "id": "acef7f666850ecd9d0c6b13e68d5287d119c2ebf163dae44eb4c31105767e651",
@@ -9702,10 +9717,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "706f95edc657e2404f39e71d29fd400a625faa11fa21cacbc8ba74e2c52ad939": {
       "id": "706f95edc657e2404f39e71d29fd400a625faa11fa21cacbc8ba74e2c52ad939",
@@ -9721,10 +9740,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "868533561d7b1d80dfa1dd98729999377d7796703abdf0f5c5198c89a6c2c082": {
       "id": "868533561d7b1d80dfa1dd98729999377d7796703abdf0f5c5198c89a6c2c082",
@@ -9740,10 +9763,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "af102f43e95c4b085abd080d891bafc2dc3f7237050a7ef7e5f00ecc8ac844f5": {
       "id": "af102f43e95c4b085abd080d891bafc2dc3f7237050a7ef7e5f00ecc8ac844f5",
@@ -9759,10 +9785,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "1cb29bc019bcf07dbd5f94bddf8cb2a1f7cba7034c413951bf5e793bbaed2cd1": {
       "id": "1cb29bc019bcf07dbd5f94bddf8cb2a1f7cba7034c413951bf5e793bbaed2cd1",
@@ -9778,10 +9808,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "9e700fe4cdcd73b4ab47b09d37397233c6aa4f8bbeb5e79ed804378fd3295885": {
       "id": "9e700fe4cdcd73b4ab47b09d37397233c6aa4f8bbeb5e79ed804378fd3295885",
@@ -9797,10 +9831,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-17T16:40:10.085029+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "99f04ebd518446b6183a2b50992cb0345c55982094af8e7ccf846919c32a41be": {
       "id": "99f04ebd518446b6183a2b50992cb0345c55982094af8e7ccf846919c32a41be",
@@ -9816,10 +9854,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-18T01:31:52.601076+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "584d0b4156cf644680f3c23d19ec7f2cf0e6ceaad315243120af167031190bb1": {
       "id": "584d0b4156cf644680f3c23d19ec7f2cf0e6ceaad315243120af167031190bb1",
@@ -9835,10 +9877,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-18T01:31:52.601076+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     },
     "67b164b1f6375077dd707d5d7fb528b0a0b5fbbe6da963bbbb12aa025cca69c5": {
       "id": "67b164b1f6375077dd707d5d7fb528b0a0b5fbbe6da963bbbb12aa025cca69c5",
@@ -9854,14 +9900,85 @@
       "category": "底盘技术",
       "seen_at": "2026-12-18T01:31:52.601076+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
+        "feishu": "sent"
+      },
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
+    },
+    "b77bbb5351b7fee1563db9a474aad814b8635584fce3786a67fc21f551a0ce75": {
+      "id": "b77bbb5351b7fee1563db9a474aad814b8635584fce3786a67fc21f551a0ce75",
+      "keys": [
+        "b77bbb5351b7fee1563db9a474aad814b8635584fce3786a67fc21f551a0ce75",
+        "c92b3af311e70ac2db9062e58c86179dc3ded7eae9d6d6bc35da8db8bc57967d"
+      ],
+      "title": "不再依赖手机投屏：深开鸿与绿源发布基于开源鸿蒙的 LuyuanOS，导航、音乐、语音交互等全部由车机原生运行",
+      "summary": "IT之家 12 月 18 日消息，深开鸿与绿源今日发布了基于开源鸿蒙联合打造的车机操作系统 LuyuanOS，随绿源高性能电摩 G 系列正式发布，搭载行业首个基于开源鸿蒙的原生车载智能体。 深开鸿 CEO 王成录表示，LuyuanOS 是原生独立车机 ，不是把应用装进车，而是让操作系统从底层长在整车上，为两轮车的算力、续航、场景与安全从底层重新设计，聚焦轻量、智能、安全、健康、可信。 IT之家获悉，LuyuanOS 的导航、音乐、语音交互等服务全部由车机原生运行，不再依赖手机投屏 ；其能力来自量身定制的系统底座与长在系统底层的原生 AI 助理，让车本身成为具备独立交互与服务能力的智能体。 官方表示，在能力层面，LuyuanOS 拥有“LIGHT” 五大核心能力： 原生车机系统（Liberating） 让用户解放双手、安心骑行； 智能交互（Intelligent） 让它成为越用越懂你的骑行伙伴； 安全守护（Guardian） 通过身份认证与数据防泄漏实现防盗、防数据外泄，以哨兵模式加前后双摄留存车辆盗改、事故影像证据，并以周边环境感知、前后盲区提醒、碰撞提醒、前车起步提醒、侧方来车提醒等前置规避风险； 人车双健康（Health） 让电池健康度、剩余续航、胎压、电机状态一目了然，变“半路抛锚”为“提前保养”，支持远程巡检，未来还将拓展骑行者疲劳度、心率监测； 常用常新（Trusted） 通过远程 OTA 持续升级，让新功能持续上车，并与开源鸿蒙生态设备互联互通，打通人车路协同体验。",
+      "link": "https://www.ithome.com/1/044/146.htm",
+      "source": "IT之家",
+      "published": "2026-12-18T08:11:56+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-18T08:25:24.822273+00:00",
+      "delivery": {
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00"
+      }
+    },
+    "5e0cc6aa4cbe00a635e466d2fe592a7db1cc58e41c95e63b794d4086a636a2ad": {
+      "id": "5e0cc6aa4cbe00a635e466d2fe592a7db1cc58e41c95e63b794d4086a636a2ad",
+      "keys": [
+        "5e0cc6aa4cbe00a635e466d2fe592a7db1cc58e41c95e63b794d4086a636a2ad",
+        "22940b1d08035eea94c86615fe21d11c023e5549701a643cc582b9e2a8e48569"
+      ],
+      "title": "上汽奥迪 E7X 旗舰 quattro 冰火庆典版上市，限时价 36.0888 万元",
+      "summary": "IT之家 12 月 18 日消息，上汽奥迪今日宣布推出奥迪 E7X 旗舰 quattro 冰火庆典版，限时臻享价 36.0888 万元。先锋 quattro 车型同步开放冰火庆典限定涂装，涂装指导价 9000 元，限时选装价 1088 元。 官方同步推出限时尊享权益，包括价值 8666 元礼包、至高 12000 元增换购补贴、首任车主整车质保、9 项奢享配置限时免费升级、专属高定车色赠送，以及金融方案、推荐奖励、流量福利、高阶辅助驾驶保障和 3 年安全顾问服务。 外观方面，新车提供鎏金红与星辉蓝两款双拼车贴。鎏金红以红宝石色调为基底辅以金色装饰，星辉蓝以宝蓝色调打底并用银色勾勒细节。车顶配备智能星钻穹顶，内置 96 颗 RGB LED 星空矩阵。 大灯采用百万级像素 DLP 投影方案，提供 8 种迎宾光毯及全场景联动灯效，解锁车辆时可点亮专属灯光仪式。车顶星空矩阵与投影大灯共同构成新车外部灯光交互系统。 内饰方面，该车搭载 59 英寸超感广域屏与 21.4 英寸 QD Mini LED 星空屏。座舱采用零压头等舱布局，支持 120 度零压躺角，配备 410mm 多功能四向电动头枕与 400mm 一体式电动无缝四向腿托。 此外，座椅具备通风、加热及 16 点全身按摩功能。二排扶手中控搭载专属智能控制屏，并附带定制收纳空间。音响系统为 9.1.4.8 BOSE Performance 悦臻音响，采用 9.1.4.8 立体声学布局，支持 3D 沉浸式空间音效，后排头枕音响可形成独立听觉区域。 智能体验方面，奥迪 E7X 于近日完成 OTA 焕新，搭载 Momenta R7 世界模型，升级实现车位到车位导航辅助驾驶功能，并在安全防护与智能座舱等维度同步更新。 智驾方面，该车配备 28 颗高精度传感器，全系标配激光雷达，支持车位到车位无缝通行及刁钻车位泊入。IT之家注意到，其倒车避让功能计划于 2027 年上线。 动力方面，该车搭载 quattro 全时智能四驱系统，全扭矩链响应速度提升 30%。配置宁德时代 109 度聚能电池与 900V 高压超充平台，CLTC 续航 751km。新车标配 22 寸轮毂与 Brembo 运动卡钳。 相关阅读： 《上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型 》",
+      "link": "https://www.ithome.com/1/044/142.htm",
+      "source": "IT之家",
+      "published": "2026-12-18T07:59:11+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-18T08:25:24.822273+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "pending"
+      },
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00"
+      }
+    },
+    "41921154a292e7667dbb37cbdc67995f42283018d5ebff963c25a06233eb9c7a": {
+      "id": "41921154a292e7667dbb37cbdc67995f42283018d5ebff963c25a06233eb9c7a",
+      "keys": [
+        "41921154a292e7667dbb37cbdc67995f42283018d5ebff963c25a06233eb9c7a",
+        "aa9218c8f550ebe1db36af7fad46154d3050ac52a4984f7a4b96cc7c9da6ce73"
+      ],
+      "title": "蔚来全新 ET5T 将于明日发布正式售价，2027 年 3 月到店",
+      "summary": "IT之家 12 月 18 日消息，蔚来今日宣布将在 12 月 19 日举办的 NIO Day 2026 上，发布蔚来全新 ET5T 各版型配置、最终上市售价并开启预订。全新 ET5T 将于 2027 年 3 月到店，根据计划开启品鉴、试驾、选配和锁单；4 月上旬大体按照预订金支付顺序进行交付。 据官方透露，全新 ET5T 升格为中大型旅行轿车，将推出长续航豪华版、高性能签名版、等高线特别版 三个版本。 据IT之家了解，蔚来全新 ET5T 车长 5,060mm，轴距达到 3,050mm。蔚来副总裁 @蔚来马麟 此前介绍，新车相比上一代车型轴距增加 162 mm ，转弯半径却实现了进一步缩小，方向盘单侧打满所需转动角度减少 50 度。这套转向系统是全国首个汽车品牌做到双芯片组、双电路、双路传感器、双绕组助力电机的双冗余自主定义转向系统。 Skyline 数字天际线采用一体式曲面屏幕，与环抱式座舱线条自然衔接，并与中控屏、NOMI、HUD 及后排天空屏共同构建多屏交互体验。车内搭载流光暖玉氛围灯，采用隐光设计，光线透过光学级暖玉饰板漫射铺展。 新车前排座椅支持完全放倒，可与后排座椅组成一张“大床”；车顶配有可旋转吸顶屏，中央扶手后方则是车载冷暖箱，上方的控制屏显示，其温域可达-10℃ 至 55℃。其他配置方面，此次新增的还包括后排独立化妆镜、手套箱等。",
+      "link": "https://www.ithome.com/1/044/027.htm",
+      "source": "IT之家",
+      "published": "2026-12-18T07:11:10+00:00",
+      "category": "底盘技术",
+      "seen_at": "2026-12-18T08:25:24.822273+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "sent"
+      },
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-18T08:25:24.822273+00:00",
+        "feishu": "2026-12-18T08:25:24.822273+00:00"
+      }
     }
   },
   "last_sent_dates": {
-    "email": "2026-12-17",
-    "feishu": "2026-12-17"
+    "email": "2026-12-18",
+    "feishu": "2026-12-18"
   }
 }
