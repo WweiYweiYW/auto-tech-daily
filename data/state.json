@@ -11059,6 +11059,25 @@
         "feishu": "pending"
       },
       "status": "pending"
+    },
+    "7f5d6563b3fb3b4dd70a045fb4c23aa26f9fec93c2cfd494f1e5785c64921ca4": {
+      "id": "7f5d6563b3fb3b4dd70a045fb4c23aa26f9fec93c2cfd494f1e5785c64921ca4",
+      "keys": [
+        "7f5d6563b3fb3b4dd70a045fb4c23aa26f9fec93c2cfd494f1e5785c64921ca4",
+        "103d175ecc33b4d177b90f52ea481c1955f1847281d3c1019005564202327f27"
+      ],
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "source": "Ars Technica Cars",
+      "published": "2026-12-21T16:00:33+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-21T23:05:00.793248+00:00",
+      "delivery": {
+        "email": "pending",
+        "feishu": "pending"
+      },
+      "status": "pending"
     }
   },
   "last_sent_dates": {
