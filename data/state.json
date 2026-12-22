@@ -7665,11 +7665,12 @@
       "seen_at": "2026-12-09T04:51:25.766514+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-12-09T04:51:25.766514+00:00"
+        "email": "2026-12-09T04:51:25.766514+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
       }
     },
     "1589c69b054394b8886aa3423ec65968c8f0f19c4a4d4259b4339a1b818e008e": {
@@ -7710,11 +7711,12 @@
       "seen_at": "2026-12-09T04:51:25.766514+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-12-09T04:51:25.766514+00:00"
+        "email": "2026-12-09T04:51:25.766514+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
       }
     },
     "02c00dabb17bb41b648a61f84877e96eb1bf246a87bfdeb866d372c7e2e91c01": {
@@ -7732,11 +7734,12 @@
       "seen_at": "2026-12-09T18:19:05.901445+00:00",
       "delivery": {
         "email": "sent",
-        "feishu": "pending"
+        "feishu": "sent"
       },
-      "status": "pending",
+      "status": "sent",
       "sent_at": {
-        "email": "2026-12-10T10:29:33.769814+00:00"
+        "email": "2026-12-10T10:29:33.769814+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
       }
     },
     "d23bfd019c261397af783bc92fd8e53e011bc27847e497f3a1e707de83a6c586": {
@@ -10884,10 +10887,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "b8aacaf95daefc66a7f93ae9d7a197033273919a59f001184f26b0bcb4258d3b": {
       "id": "b8aacaf95daefc66a7f93ae9d7a197033273919a59f001184f26b0bcb4258d3b",
@@ -10903,10 +10910,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "9b41fbc867954a15b041fd31a5ab504c2c5c3c5b7d1f5a1811262d152de1c8d3": {
       "id": "9b41fbc867954a15b041fd31a5ab504c2c5c3c5b7d1f5a1811262d152de1c8d3",
@@ -10922,10 +10933,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "b80e277ad24f2c56370f9eb96f9c952247d8a54a2fc16f4c1193af7efcbcb8d6": {
       "id": "b80e277ad24f2c56370f9eb96f9c952247d8a54a2fc16f4c1193af7efcbcb8d6",
@@ -10941,10 +10955,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "32e1d742a2cda3ccaa1d1d1c6d74b24a412fd8a9984689c294cc296d8bb7bbaf": {
       "id": "32e1d742a2cda3ccaa1d1d1c6d74b24a412fd8a9984689c294cc296d8bb7bbaf",
@@ -10960,10 +10978,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "51b05c31fbc4f4bb98e894d0a2a357b451d5a5360dafd509b7532476e057f80a": {
       "id": "51b05c31fbc4f4bb98e894d0a2a357b451d5a5360dafd509b7532476e057f80a",
@@ -10979,10 +11000,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "659398856c17a9f60834ea413b627f8429b312cc92baed9c0ac681f86361807a": {
       "id": "659398856c17a9f60834ea413b627f8429b312cc92baed9c0ac681f86361807a",
@@ -10998,10 +11023,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-21T12:14:45.985183+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "51b1c086ccb0ef6cb5fbbcb2f54f4a321774be39f4d89424c10f510e10d4c93d": {
       "id": "51b1c086ccb0ef6cb5fbbcb2f54f4a321774be39f4d89424c10f510e10d4c93d",
@@ -11017,10 +11045,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T15:40:35.393228+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "75b1b64fd1ee1279f119fdb37a61969c77d6dbd7f59ab4c3a0502d27faecc6e0": {
       "id": "75b1b64fd1ee1279f119fdb37a61969c77d6dbd7f59ab4c3a0502d27faecc6e0",
@@ -11036,10 +11068,14 @@
       "category": "底盘技术",
       "seen_at": "2026-12-21T15:40:35.393228+00:00",
       "delivery": {
-        "email": "pending",
-        "feishu": "pending"
+        "email": "sent",
+        "feishu": "sent"
       },
-      "status": "pending"
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "fe21263a7e33c321ca986c61cc362dba481e988c519d9a97bc1210a84ca68d58": {
       "id": "fe21263a7e33c321ca986c61cc362dba481e988c519d9a97bc1210a84ca68d58",
@@ -11055,10 +11091,13 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-21T15:40:35.393228+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
     },
     "7f5d6563b3fb3b4dd70a045fb4c23aa26f9fec93c2cfd494f1e5785c64921ca4": {
       "id": "7f5d6563b3fb3b4dd70a045fb4c23aa26f9fec93c2cfd494f1e5785c64921ca4",
@@ -11074,14 +11113,152 @@
       "category": "汽车新技术",
       "seen_at": "2026-12-21T23:05:00.793248+00:00",
       "delivery": {
-        "email": "pending",
+        "email": "sent",
         "feishu": "pending"
       },
-      "status": "pending"
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "f67e4f84e43e998cf4a436a92970d2ad4b7ca3d0f18844b03b3dd930b37012b8": {
+      "id": "f67e4f84e43e998cf4a436a92970d2ad4b7ca3d0f18844b03b3dd930b37012b8",
+      "keys": [
+        "f67e4f84e43e998cf4a436a92970d2ad4b7ca3d0f18844b03b3dd930b37012b8",
+        "6939b20446ed8a83bfb70b8bba91bc2cfe99a5a87c3d028fd258b83c01b11a1d"
+      ],
+      "title": "阿斯顿 · 马丁达喀尔战车公布：“无畏舰”造型， 3.0 升双涡轮 V6 心脏加持",
+      "summary": "IT之家 12 月 22 日消息，约一个月前，阿斯顿 · 马丁将《使命召唤：现代战争 4》中的军用风格 SUV“无畏舰”带入现实，推出越野赛车 AMR Dreadnought。时间来到 21 日，新车的详细技术参数也正式公布。 AMR Dreadnought 搭载 Prodrive 打造的 3.0L V6 双涡轮增压发动机 。受赛事规则限制，曲轴、活塞等发动机内部零件必须采用量产件，涡轮增压器则与阿斯顿 · 马丁 Vantage 公路版及 GT4 赛车同款。 传动系统采用法国越野赛车零部件厂商 SADEV 定制的六速序列式变速箱 ，保留传统离合器，需要车手手动换挡。按照赛事规定，新车必须安装扭矩计监测动力输出，最大功率不得超过 355 马力 。 赛事还规定，四驱赛车必须采用前中置发动机布局。AMR Dreadnought 配备传统中央差速器，前后桥均配备机械式差速器。Prodrive 技术总监大卫 · 兰普沃斯解释道，只有后驱车才会考虑把发动机放在车尾。对于四驱车来说，有很多理由把发动机往前挪。 新车四轮均采用双叉臂悬架，叉臂设计前后左右通用 。每个车轮配备两支螺旋弹簧减振器，全车共 8 支。即使其中一支失效，同一车轮上的另一支仍能继续工作。 AMR Dreadnought 采用赛事规定的 37 英寸轮胎，由百路驰供应，搭配 17 英寸轮圈。前后轮均采用 Alcon 的 355.6mm 制动盘和六活塞卡钳。 降低风阻是阿斯顿 · 马丁设计时的首要考量。车尾造型让车身整体获得下压力，同时尽量抑制车头升力。车身还能通过引导气流满足散热需求，并减少水和灰尘的侵入。 新车随车携带两条备胎和备用悬架叉臂 。车手还要接受专门训练，确保能在两分钟内换好漏气的轮胎。为了方便维修，整台 V6 发动机都可以像卡匣一样抽出来。 IT之家注：明年达喀尔拉力赛将于 1 月 9 日从葡萄牙发车，1 月 23 日收官。车手们将征战 12 个赛段，穿越数千公里的沙漠。 阿斯顿 · 马丁的参赛车手包括旗下 F1 车手费尔南多 · 阿隆索、国际汽联世界拉力锦标赛冠军塞巴斯蒂安 · 勒布，以及 2025 年国际汽联世界越野拉力锦标赛冠军卢卡斯 · 莫赖斯。",
+      "link": "https://www.ithome.com/1/045/672.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T06:46:00+00:00",
+      "category": "底盘技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "sent"
+      },
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "331f3664d66321e0c1aa173f06f1d97fdd5dd3b0bc4655aa4fb596ec378b904f": {
+      "id": "331f3664d66321e0c1aa173f06f1d97fdd5dd3b0bc4655aa4fb596ec378b904f",
+      "keys": [
+        "331f3664d66321e0c1aa173f06f1d97fdd5dd3b0bc4655aa4fb596ec378b904f",
+        "e80157a5a8f9a6b6a7f4772e6ceedbeecd889ed95bb9688f9ae85723f7c0cca8"
+      ],
+      "title": "起售价有望下探：广汽埃安 N60 510 Pro 车型 12 月 25 日上市，纯电续航 510km",
+      "summary": "IT之家 12 月 22 日消息，广汽宣布旗下埃安 N60 510 Pro 车型将于 12 月 25 日上市，该版本车型定位为新增入门配置版本，并有望进一步拉低起售价格。作为参考，此前已上市的埃安 N60 车型全部为 Ultra 版本，售价 10.98-12.98 万元 。 埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计，车身采用半隐藏式门把手，车内采用 15.6 英寸 2.5K 中控屏，内置 ADiGO 6.0 系统，车辆长宽高分别为 4615x1883x1673mm，轴距 2775mm。 IT之家注意到，目前官方尚未剧透埃安 N60 510 Pro 的具体配置信息，不过从汽车型号可以看出其 CLTC 纯电续航为 510km。另参考现款车型，该车预计将搭载单电机，最大功率 165kW，最大扭矩 205N·m，30%-80% 充电 23 分钟。",
+      "link": "https://www.ithome.com/1/045/637.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T06:37:26+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "pending"
+      },
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "b3d908b1caefef01b45e0501ced3f8af8048c41e8857d63f64e6508797ead837": {
+      "id": "b3d908b1caefef01b45e0501ced3f8af8048c41e8857d63f64e6508797ead837",
+      "keys": [
+        "b3d908b1caefef01b45e0501ced3f8af8048c41e8857d63f64e6508797ead837",
+        "061ba985e409526cf812030cb26e942691659e53fef7b2ceaf15c3d85e06cf3a"
+      ],
+      "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+      "summary": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。 美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！” 霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距离体验这款车。 IT之家注意到，特斯拉于美国当地时间 11 月 13 日（北京时间 11 月 14 日）向部分受邀消费者开放了私人用途 Cybercab 的订购。该车售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），车主还须每月支付 299 美元（现汇率约合 2,007 元人民币）的自动驾驶订阅费。 特斯拉原计划于 12 月启动交付，如今距离年底已不足两周，留给该公司的时间已经不多了。 此次交付还关系到一场颇受关注的赌约。知名科技博主马克斯 · 布朗利（Marques Brownlee，网名 MKBHD）此前曾打赌，如果特斯拉能在 2026 年年底前，以不超过 3 万美元（现汇率约合 20.1 万元人民币） 的价格向普通消费者交付一款没有方向盘的双座无人驾驶出租车，他就当着镜头剃光头。埃隆 · 马斯克（Elon Musk）接受了这一赌约。 布朗利自己也订购了一辆 Cybercab，并表示会“遵守赌约的精神”。 特斯拉本周推送的 4.64.0 版 App 已加入对 Cybercab 的支持 ，包括车辆 3D 模型及一系列控制功能。新版 App 还引入了类似于 Banish（自动驶离）的功能，乘客下车后，Cybercab 可以自行寻找停车位、返回家中，或在附近绕行等候。 车主还可以远程召唤车辆、指定停车地点及设置目的地，其中不少功能移植自 Robotaxi 应用。 Cybercab 的美国环保署（EPA）预估续航里程为 279 英里（约 449 公里），整车基础质保为 4 年或 5 万英里（约 8.05 万公里）。特斯拉此前还透露，未来车主有望将自己的 Cybercab 加入该公司的 Robotaxi 网约车运营网络。 在商业运营方面，特斯拉已在三座城市提供无需人工监督、没有方向盘的 Cybercab 无人驾驶出行服务。迈阿密是最新开通该服务的城市，目前每次乘车仅需 5 美元（现汇率约合 33.6 元人民币） 。",
+      "link": "https://www.ithome.com/1/045/558.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T04:48:58+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "pending"
+      },
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "c72be6455c86b581a856634a2e5ba023674540005197eb37c397527433cec613": {
+      "id": "c72be6455c86b581a856634a2e5ba023674540005197eb37c397527433cec613",
+      "keys": [
+        "c72be6455c86b581a856634a2e5ba023674540005197eb37c397527433cec613",
+        "c73967d7e9ec4e9ac096c805f159fbf8a2023998aa8e1f050d66150e72d8f8fa"
+      ],
+      "title": "Slate：苹果 Apple Store 怎么了？“美国最佳购物体验”已变味",
+      "summary": "IT之家 12 月 22 日消息，科技媒体 Slate 昨日（12 月 21 日）发布博文，指出曾被视为“美国最佳购物体验”的 Apple Store 线下门店已变味，已从“用户体验至上”转向“业绩优先”，其店员的推销指标越来越重。 被誉为“Apple Store 之父”、曾与乔布斯共同打造苹果零售体系的罗恩 · 约翰逊（Ron Johnson）指出，2026 年走访了米兰、巴黎和法国南部的 Apple Store 门店，发现线下体验“过度流程化”。 罗恩 · 约翰逊，图源：WikiMedia IT之家查询公开资料，他曾任苹果零售业务高级副总裁，也是 Apple Store 的主要缔造者，他在苹果工作约 12 年，经手开设了 350 家门店，合计约占苹果现有门店总数（接近 540 家）的四分之三。 在最新采访中，约翰逊称当前 Apple Store 线下顾客体验已变得生硬，认为苹果在店内对顾客“使用技术过于密集”，并称这是苹果的“唯一失误”。 苹果为更好地管理客流，于 2010 年代中期引入礼宾预约和数字排队系统。结果顾客进店后可能被告知暂时没人能接待，姓名会被记到名单上，要找个地方站着等员工有空。 约翰逊说，这样的服务是“交易式”的，店员只是一个接一个地处理顾客。他还说：“人与人的连接是无法被流程化的。顾客不喜欢这种体验，店员也不喜欢提供这种体验”。 该媒体还采访了前 Apple Store 店员，由于考核指标越来越多、工作量上升而人手减少、培训被压缩等原因，导致其工作热情被消磨，有种“把人当机器”的感觉。 梅根 · 利（Megen Leigh）于 2007 年加入苹果零售团队，并于 2024 年离职，她表示许多老员工觉得“一个做运营的人被放到管人的位置上，然后开始把人当作运营来对待”。 她表示 Apple Store 早年店里关心的是产品知识和顾客需求。不过到她离职时，常听到的问题是“怎样用更少的人接待更多顾客”以及“怎样用更少的资源做更多事”。 而且在日常运营中，她表示苹果公司显著增强对“可衡量事项”的绩效，涵盖库房取货用时、维修用时、销售和保险售出数量等。 一名前员工在网上写道，考核包括 AppleCare+ 销量、配件搭配率、是否向顾客介绍 Apple Intelligence、客户满意度、运营商激活数和商务团队引荐数，“清单没有尽头，似乎每天都在加”。另有员工说“数字被压得很狠”，觉得自己“一直在显微镜下”。 在培训方面，一名前员工称，自己 2016 年入职时核心培训是连续两周、每周五天，现在新人“能有 16 小时培训就算幸运”。 此外基于前员工的反馈，创意专员称，Today at Apple 课程“已变成推销广告”。",
+      "link": "https://www.ithome.com/1/045/543.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T03:49:48+00:00",
+      "category": "底盘技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "sent"
+      },
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "09a724660ef2a5add0c20dbbaf70cb0b83d04066255f25394cff51156edfc0f9": {
+      "id": "09a724660ef2a5add0c20dbbaf70cb0b83d04066255f25394cff51156edfc0f9",
+      "keys": [
+        "09a724660ef2a5add0c20dbbaf70cb0b83d04066255f25394cff51156edfc0f9",
+        "97632694aa205d2bc9cd65d24347eccac084b94c8f796f05fb11d0527300845e"
+      ],
+      "title": "黄仁勋致英伟达全员年终信：我们共同成就了一番非凡的事业（附全文）",
+      "summary": "IT之家 12 月 22 日消息，当地时间 21 日上午，英伟达 CEO 黄仁勋向全体员工发出一封年终邮件。据《商业内幕》报道，黄仁勋在信中对自己的过失以及给员工带来的痛苦深表懊悔，并承诺做一名更好的领导者。 身为全球最重要的企业之一，英伟达在一片忙乱中迎来了 2026 年岁末。黄仁勋肯定了员工的工作，也谈到了自己的过失。“能回到公司，我深感荣幸，也绝不会觉得这是理所当然的。我会尽一切努力重新赢得大家的信任，做一名更好的领导者。” 信中随后谈到，英伟达在全球基础设施中扮演着重要角色，肩负这份责任，每个人都必须以最高标准 要求自己，黄仁勋本人尤其如此。 至于如何加强对英伟达技术的保护，黄仁勋在信中提到的举措包括建立新的董事会监督机制，以及为公司的合规、安全和情报工作配备新的领导班子。 《商业内幕》披露了邮件全文，IT之家附内容如下： 亲爱的英伟达同事们： 岁末将至，祝大家和自己所爱的人共度一个轻松愉快的假期。辛苦了一年，你们理应好好休息一下。 过去几周，大家过得格外艰难，我也深刻体会到了什么是谦卑。我让你们失望了。对于自己的过失，以及由此给大家带来的痛苦，我深感懊悔 。我从中吸取了沉痛的教训。能回到公司，我深感荣幸，也绝不会觉得这是理所当然的。我会尽一切努力重新赢得大家的信任，做一名更好的领导者。我们会一起让英伟达变得更加强大。 你们今年取得的成就，让我无比自豪 。 RTX Spark 重新定义了个人电脑。我们的独立 CPU Vera 走在行业前列。首款共封装硅光子产品也顺利出货。承载着我们迄今最宏大愿景的新一代 AI 工厂 Vera Rubin，更是进入了全面量产阶段。 你们正为美国打造一个面向全球、开放的前沿 AI 生态系统 。这里有服务于智能体的 Nemotron、用于物理 AI 的 Cosmos、用于机器人的 GR00T、用于自动驾驶汽车的 Alpamayo，还有面向气候研究的 Earth-2 和面向生物学研究的 Proteina-Complexa 等模型。 AI 让人们有能力做到过去不可能做到的事。这正是我们必须坚持开放 AI 的原因。让 AI 保持开放，就是要让每个人、每家初创企业、小企业和成熟企业都有机会创新、有能力参与竞争，也要让所有人都能参与其中。无论是学生和老师、照护者和建设者，还是艺术家和发明家、农民和创业者，AI 都属于我们每一个人。 开放的同时，也必须保障安全。我们在设计模型时就将安全防护和透明度纳入其中，还开源了我们的智能体安全技术 OpenShell。我们将与政策制定者携手，让 AI 既开放又安全。 你们的工作成果随处可见。数千家初创企业和享誉业界的百年老牌企业，都在借助英伟达的平台重塑自身。我们推出的 CUDA-X 系列工具能让科学和工程各领域的智能体运行得更快。从放射学到量子计算，我们的算力不断助力各个领域取得新发现。搭载我们自动驾驶技术的梅赛德斯-奔驰汽车已经上路，我们的机器人技术也在卡特彼勒的机械设备和西门子的工厂里发挥作用。 新的一年，从地球上的 AI 工厂到太空计算，DSX POD 和 Kyber Galaxy 将带领我们探索新的前沿领域。 在美国各地，你们的工作为电工、管道工和钢铁工人创造了就业机会，也让美国朝着重新成为建设者国度的方向迈进。 我一直知道，我们共同成就了一番非凡的事业 。此时此刻，我比以往任何时候都更能感受到这一点。33 年前，我们还是一家靠着一股拼劲起家的初创公司，今天，英伟达已成为不可或缺的基础设施。游戏玩家、科学家、创作者、开发者、供应商、客户和股东都离不开我们，美国政府和世界各地值得信赖的合作伙伴也同样如此。 肩负这份责任，我们每个人都必须以最高标准要求自己，尤其是我 。为了更好地保护我们的技术，我们正引入新的董事会监督机制，并由新的领导团队负责合规、安全和情报工作。接下来还有许多事情要做，能和大家一起完成这些工作，我无比自豪。 我会全力以赴。 祝大家节日快乐。趁着假期好好休息，养精蓄锐。感谢大家所做的一切。 黄仁勋 Dear NVIDIANs, As we wrap up the year, I want to wish all of you a restful and well-deserved holiday with the people you love. The last several weeks have been incredibly difficult for you and humbling for me. I let you down. I deeply regret my personal failings and the pain they brought you. I've learned hard lessons. Being back at the company is a privilege I do not take for granted. I will work tirelessly to earn back your trust and be a better leader for all of you. Together, we will make our company even stronger. I am so proud of what you accomplished this year. RTX Spark reinvented the PC. Vera, our standalone CPU, is industry-leading. We shipped the first co-packaged silicon photonics. And Vera Rubin, our most ambitious generation of AI factories, is in full production. You are building America's open frontier AI ecosystem for the world, with models like Nemotron for agents, Cosmos for physical AI, GR00T for robotics, Alpamayo for autonomous vehicles, Earth-2 for climate and Proteina-Complexa for biology. AI helps people do what was once impossible. That's why we must keep AI open. Keeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete. It means bringing everyone along: students and teachers, caregivers and builders, artists and inventors, farmers and entrepreneurs. AI is for all of us. Open must also stand for safety. We build safeguards and transparency into our models, and we open-sourced OpenShell, our agent safety technology. We will work with policymakers to keep AI both open and safe. Your work is everywhere. Thousands of startups and iconic century-old companies are reinventing themselves on NVIDIA platforms. We launched CUDA-X tools that accelerate agents across every field of science and engineering. Our computing powers new discoveries, from radiology to quantum computing. Our self-driving technology is on the road with Mercedes-Benz, and our robotics technology is at work in Caterpillar machines and Siemens factories. In the new year, DSX POD and Kyber Galaxy will take us to new frontiers, from AI factories on Earth to computing in space. Across America, your work is creating jobs for electricians, plumbers and steelworkers, and helping us become a nation of builders again. I've always known, and now ",
+      "link": "https://www.ithome.com/1/045/538.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T03:35:31+00:00",
+      "category": "汽车新技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "pending"
+      },
+      "status": "pending",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00"
+      }
+    },
+    "3586ecaecca7741a9a8aa84a70f962ad360b26fe7f9caee0d8d2d36f68bf4480": {
+      "id": "3586ecaecca7741a9a8aa84a70f962ad360b26fe7f9caee0d8d2d36f68bf4480",
+      "keys": [
+        "3586ecaecca7741a9a8aa84a70f962ad360b26fe7f9caee0d8d2d36f68bf4480",
+        "23c2fafa2b9a4e141a45d0d702f8cff755f14eb15ac5830955ff778b1738a567"
+      ],
+      "title": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+      "summary": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据丰田介绍，这套系统主要有两种应用场景。 一是帮助驾驶员在车流密集时把握变道时机。系统会识别车内播放的音乐中每小节的强拍。每当强拍响起，车道保持系统便会减小方向盘的转向阻力，引导驾驶员踩着节拍变道 ，其余时间则维持或增大阻力。 二是让多辆配备这套系统的汽车联网协作。系统可以错开各辆车的节拍提示，让一辆车先并入目标车道，另一辆车等待几拍后再变道。为确保车辆在合适的时机变道，系统还可以暂停播放、跳过一段音乐，甚至生成新的音乐。 需要提醒的是，这项技术仍处于专利申请阶段，未来能否量产尚不确定。",
+      "link": "https://www.ithome.com/1/045/514.htm",
+      "source": "IT之家",
+      "published": "2026-12-22T02:51:50+00:00",
+      "category": "底盘技术",
+      "seen_at": "2026-12-22T06:49:16.754278+00:00",
+      "delivery": {
+        "email": "sent",
+        "feishu": "sent"
+      },
+      "status": "sent",
+      "sent_at": {
+        "email": "2026-12-22T06:49:16.754278+00:00",
+        "feishu": "2026-12-22T06:49:16.754278+00:00"
+      }
     }
   },
   "last_sent_dates": {
-    "email": "2026-12-21",
-    "feishu": "2026-12-21"
+    "email": "2026-12-22",
+    "feishu": "2026-12-22"
   }
 }
